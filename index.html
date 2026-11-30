@@ -1,1 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BI Bytes With Me | Portfolio</title>
+
+  <!-- ===== STYLE: controls how everything looks ===== -->
+  <style>
+    /* Colours used across the page - change these to restyle everything */
+    :root {
+      --bg: #0f1117;        /* page background */
+      --card: #1a1d27;      /* project card background */
+      --text: #e6e6e6;      /* main text */
+      --muted: #9aa0ad;     /* lighter text */
+      --accent: #f5a623;    /* your brand orange */
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Keeps content centred and not too wide */
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+    /* ---- Top navigation bar ---- */
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 0;
+    }
+    nav .logo { font-weight: 700; color: var(--accent); font-size: 1.2rem; }
+    nav a { color: var(--text); text-decoration: none; margin-left: 20px; }
+    nav a:hover { color: var(--accent); }
+
+    /* ---- Hero (big intro section) ---- */
+    .hero { padding: 80px 0 60px; text-align: center; }
+    .hero img {
+      width: 140px; height: 140px; border-radius: 50%;
+      border: 3px solid var(--accent); margin-bottom: 20px;
+    }
+    .hero h1 { font-size: 2.4rem; margin-bottom: 10px; }
+    .hero p { color: var(--muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto 25px; }
+
+    .btn {
+      display: inline-block; padding: 10px 22px; border-radius: 6px;
+      background: var(--accent); color: #000; font-weight: 600;
+      text-decoration: none; margin: 5px;
+    }
+    .btn.outline { background: transparent; color: var(--accent); border: 2px solid var(--accent); }
+
+    /* ---- Section titles ---- */
+    section { padding: 50px 0; }
+    section h2 { font-size: 1.8rem; margin-bottom: 25px; border-left: 4px solid var(--accent); padding-left: 12px; }
+
+    /* ---- Skills tags ---- */
+    .skills span {
+      display: inline-block; background: var(--card); padding: 6px 14px;
+      border-radius: 20px; margin: 5px; border: 1px solid #2c3040;
+    }
+
+    /* ---- Project cards in a grid ---- */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card); border-radius: 10px; overflow: hidden;
+      border: 1px solid #2c3040; transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card img { width: 100%; height: 170px; object-fit: cover; background: #2c3040; }
+    .card-body { padding: 18px; }
+    .card-body h3 { margin-bottom: 8px; }
+    .card-body p { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
+    .tags span { font-size: 0.8rem; color: var(--accent); margin-right: 8px; }
+    .card-body a { display: inline-block; margin-top: 12px; color: var(--accent); text-decoration: none; font-weight: 600; }
+
+    /* ---- Footer ---- */
+    footer { text-align: center; padding: 40px 0; color: var(--muted); border-top: 1px solid #2c3040; }
+    footer a { color: var(--accent); text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav>
+      <div class="logo">BI Bytes With Me</div>
+      <div>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="https://bibyteswithme.github.io">Training</a>
+      </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <div class="hero">
+      <!-- Put your logo/photo file in an "images" folder and use its name here -->
+      <img src="images/logo.png" alt="BI Bytes With Me logo">
+      <h1>Hi, I'm [Your Name]</h1>
+      <p>Data analyst sharing beginner-friendly projects in Excel, SQL and Power BI.</p>
+      <a class="btn" href="#projects">View Projects</a>
+      <a class="btn outline" href="https://bibyteswithme.github.io">Join My Training</a>
+    </div>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>Excel</span>
+        <span>SQL</span>
+        <span>Power BI</span>
+        <span>DAX</span>
+        <span>Power Query</span>
+        <span>Data Visualization</span>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+
+        <!-- Project card 1: copy this whole <div class="card"> block to add more projects -->
+        <div class="card">
+          <img src="images/telco-churn.png" alt="Telco churn analysis screenshot">
+          <div class="card-body">
+            <h3>Telco Customer Churn EDA</h3>
+            <p>Exploratory data analysis on telecom customer churn, built entirely in Excel.</p>
+            <div class="tags"><span>Excel</span><span>Statistics</span><span>EDA</span></div>
+            <a href="https://github.com/bibyteswithme/telco-churn-eda">View project →</a>
+          </div>
+        </div>
+
+        <!-- Project card 2 -->
+        <div class="card">
+          <img src="images/sql-series.png" alt="SQL series screenshot">
+          <div class="card-body">
+            <h3>SQL From Scratch</h3>
+            <p>A step-by-step SQL series for beginners, from basic queries to joins.</p>
+            <div class="tags"><span>SQL</span><span>Beginner</span></div>
+            <a href="https://github.com/bibyteswithme/sql-series-sql-from-scratch">View project →</a>
+          </div>
+        </div>
+
+        <!-- Project card 3 -->
+        <div class="card">
+          <img src="images/powerbi-dashboard.png" alt="Power BI dashboard screenshot">
+          <div class="card-body">
+            <h3>Power BI Sales Dashboard</h3>
+            <p>Interactive dashboard with KPIs, trends and drill-downs. Includes .pbix file.</p>
+            <div class="tags"><span>Power BI</span><span>DAX</span></div>
+            <a href="#">View project →</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>
+      <a href="mailto:bibyteswithme@gmail.com">Email</a>
+      <a href="https://github.com/bibyteswithme">GitHub</a>
+      <a href="https://bibyteswithme.github.io">Training</a>
+    </p>
+    <p style="margin-top:10px;">© 2026 BI Bytes With Me</p>
+  </footer>
+</body>
+</html>
 
